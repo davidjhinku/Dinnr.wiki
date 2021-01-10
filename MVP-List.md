@@ -8,7 +8,7 @@ Dinnr is an OpenTable clone that allows users to create, search, and favorite lo
 * Users can sign up, sign in, and logout 
 * Users can use a demo login to test the site
 * Users can't access area's without login (reservations, favorites, creating reviews)
-* * Users will still see restaurants and other user reviews
+  * Users will still see restaurants and other user reviews
 
 ### **3. (01/20/21, 2 days)**
 * 
