@@ -5,4 +5,4 @@ Welcome to the Dinnr wiki!
 Dinnr Live (to be linked)
 
 * [MVP List](https://github.com/davidjhinku/Dinnr/wiki/MVP-List)
-* Schema (to be linked)
+* [Schema](https://github.com/davidjhinku/Dinnr/wiki/Schema)
