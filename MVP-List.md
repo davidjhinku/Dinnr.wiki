@@ -43,4 +43,4 @@ Dinnr is an OpenTable clone that allows users to create, search, and favorite lo
 ### **Bonus 3. Points for bookings**
 * 
 
-### **7. Production README (01/29/21, 0.5 days)
+### **7. Production README (01/29/21, 0.5 days)**
