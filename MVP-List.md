@@ -6,3 +6,5 @@ Dinnr is an OpenTable clone that allows users to create, search, and favorite lo
 
 ** 2. New account creation, login, and guest/demo login (01/20/21, 2 days)**
 * Users can sign up, sign in, and logout 
+
+**is this text bolded?**
