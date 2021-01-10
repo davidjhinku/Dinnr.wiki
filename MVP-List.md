@@ -12,7 +12,13 @@ Dinnr is an OpenTable clone that allows users to create, search, and favorite lo
 
 ### **3.Restaurants (01/20/21, 2 days)**
 * Users will be presented a 
-* 
+* Main Page
+  * Banner with logo, location, sign-in, and sign-out
+    * Button to switch to 'Business' accounts page
+  * Container to search for a table
+    * Must select date, time, party size
+    * Optional entry for location, restaurant, or cuisine
+  *
 
 
 ### **4. Reservations (01/20/21, 2 days)**
@@ -33,14 +39,24 @@ Dinnr is an OpenTable clone that allows users to create, search, and favorite lo
 * 
 
 ### **Bonus 1. Discover/explore**
-* 
+* Users filter through a simple quiz and are presented with matching restaurants
+* Additional tags will be collected for each restaurant
+  * Ex. date-night vs family-friendly, casual vs upscale, etc.
+* Users still fill out date, party size, and location
+* Submission generates list of matches with links to book 
 
-### **Bonus 2. Helpful Reviews**
+### **Bonus 2. Want-to-go**
+* Users can add restaurants to a list to visit at a later time
+* List will be displayed as a scrollable container on the main show page
+
+### **Bonus 3. Helpful Reviews**
 * Users can mark other reviews as helpful
-  * Will display a counter of thumbs
-  * Most helpful review will be displayed at top of reviews list
+* Reviews will display a counter of thumbs
+* Most helpful review will be displayed at top of reviews list
 
-### **Bonus 3. Points for bookings**
-* 
+### **Bonus 4. Points for bookings**
+* Rewards program for making reservations and leaving reviews
+* User profiles will display badges indicating status in program (bronze, silver, and gold)
+* Users can view their progress towards earning status in their account page
 
 ### **7. Production README (01/29/21, 0.5 days)**
