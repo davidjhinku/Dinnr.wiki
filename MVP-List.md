@@ -10,7 +10,7 @@ Dinnr is an OpenTable clone that allows users to create, search, and favorite lo
 * Users can't access area's without login (reservations, favorites, creating reviews)
   * Viewing restaurants with user reviews will still be visible
 
-### **3.Restaurants (01/20/21, 2 days)**
+### **3.Restaurants (01/23/21, 3 days)**
 * Users will be able to view restaurants and reviews in scrollable containers
 * Toggling to the business page shows the restaurant creation form
 * Main Show Page
@@ -27,20 +27,20 @@ Dinnr is an OpenTable clone that allows users to create, search, and favorite lo
     * Restaurant match quiz (see bonus 4 below)
   * Footer containing about and social links
 
-### **4. Reservations (01/20/21, 2 days)**
+### **4. Reservations (01/25/21, 2 days)**
 * Reservations can be made when logged in
   * If not logged in, a request for a reservation redirects to login page
     * Successful login redirects to complete reservation
 * Users can view, edit and delete their reservations in the accounts page
 * Owners can view booked reservations in their business profiles
 
-### **5. Reviews/Ratings (01/20/21, 2 days)**
+### **5. Reviews/Ratings (01/27/21, 2 days)**
 * Users can leave a review and rating after their reservation which are publicly viewable
   * Rating from 1-5 stars and review length > 140 characters required to save
 * Users can see a list of all reviews left by them
 * Users can edit or delete their own reviews
 
-### **6. Favorites (01/20/21, 2 days)**
+### **6. Favorites (01/28/21, 1 days)**
 * Users can favorite a restaurant before or after a visit
   * If not logged-in, redirect to login page then favorite upon successful login
 * Favorites list can be managed from profile or through click on star icon from main view page
