@@ -4,5 +4,5 @@ Welcome to the Dinnr wiki!
 
 Dinnr Live (to be linked)
 
-* MSP List (to be linked)
+* MVP List (to be linked)
 * Schema (to be linked)
