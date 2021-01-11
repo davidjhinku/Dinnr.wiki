@@ -33,16 +33,47 @@
 | `user_id`          | integer   | not null, indexed         |
 | `restaurant_id`    | string    | not null, indexed         |
 
-* index on `user_id, unique: true`
-* index on `restaurant_id, unique: true`
+* index on `user_id`
+* index on `restaurant_id`
 * `user_id` references `users`
 * `restaurant_id` references `restaurants`
 
-## `categories`
+## `restaurant_categories`
 
-## `category_restaurant_joins`
+
+## `restaurant_category_joins`
 
 ## `menu`
+| column name        | data type | details                   |
+|--------------------|-----------|---------------------------|
+| `id`               | integer   | not null, primary key     |
+| `name`             | string    | not null                  |
+| `restaurant_id`    | string    | not null, indexed         |
 
+* index on `restaurant_id`
+* `restaurant_id` references `restaurants`
+//dinner, lunch etc
 
+## `menu_categories`
+| column name        | data type | details                   |
+|--------------------|-----------|---------------------------|
+| `id`               | integer   | not null, primary key     |
+| `name`             | string    | not null                  |
+| `menu_id`          | string    | not null, indexed         |
 
+* index on `menu_id`
+* `menu_id` references `menu`
+//desserts, starters, meats etc
+
+## `items`
+
+## `menu_items_joins`
+| column name        | data type | details                   |
+|--------------------|-----------|---------------------------|
+| `id`               | integer   | not null, primary key     |
+| `menu_category_id` | string    | not null, indexed         |
+| `item_id`          | string    | not null, indexed         |
+* index on `menu_category_id`
+* index on `item_id`
+* `menu_category_id` references `menu categories`
+* `item_id` references `items`
