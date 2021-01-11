@@ -40,6 +40,17 @@
 
 //Need some form of login to manage who can create a restaurant and view it's reservations. Was deciding between linking this to an existing user or having restaurant inherit from user to have auth
 
+## `favorites`
+| column name        | data type | details                        |
+|--------------------|-----------|--------------------------------|
+| `id`               | integer   | not null, primary key          |
+| `user_id`          | integer   | not null, indexed, foreign key |
+| `restaurant_id`    | string    | not null, indexed, foreign key |
+| `created_at`       | datetime  | not null                       |
+| `updated_at`       | datetime  | not null                       |
+* index on `user_id` referencing `users`
+* index on `restaurant_id` referencing `restaurants`
+
 ## `reviews`
 | column name      | data type | details                        |
 |------------------|-----------|--------------------------------|
@@ -54,18 +65,6 @@
 * index on `reservation_id` referencing `reservations`
 * index on `user_id` referencing `users`
 * index on `restaurant_id` referencing `restaurants`
-
-## `reservations`
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
-| `id`          | integer   | not null, primary key          |
-| `date`        | date      | not null                       |
-| `time`        | time      | not null                       |
-| `party_size`  | integer   | not null                       |
-| `timeslot_id` | integer   | not null, indexed, foreign key |
-| `created_at`  | datetime  | not null                       |
-| `updated_at`  | datetime  | not null                       |
-* index on `timeslot_id` referencing `timeslot`
 
 ## `business_hours`
 | column name     | data type | details                        |
@@ -94,16 +93,17 @@
 
 //The thought is to have a method generate available slots for a date when users request an appointment by checking for what reservations are made on the date and collecting available spaces based on the duration around that time - potential bonus add in tables so we can have multiple bookings in a spot, would need joins between reservation/timeslots and tables table?
 
-## `favorites`
-| column name        | data type | details                        |
-|--------------------|-----------|--------------------------------|
-| `id`               | integer   | not null, primary key          |
-| `user_id`          | integer   | not null, indexed, foreign key |
-| `restaurant_id`    | string    | not null, indexed, foreign key |
-| `created_at`       | datetime  | not null                       |
-| `updated_at`       | datetime  | not null                       |
-* index on `user_id` referencing `users`
-* index on `restaurant_id` referencing `restaurants`
+## `reservations`
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `date`        | date      | not null                       |
+| `time`        | time      | not null                       |
+| `party_size`  | integer   | not null                       |
+| `timeslot_id` | integer   | not null, indexed, foreign key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
+* index on `timeslot_id` referencing `timeslot`
 
 ## `restaurant_categories`
 | column name  | data type | details               |
