@@ -37,6 +37,7 @@
 * `has_many` categories
 * `has_many` attribute
 * `has_many` menus
+
 //Need some form of login to manage who can create a restaurant and view it's reservations. Was deciding between linking this to an existing user or having restaurant inherit from user to have auth
 
 ## `reviews`
@@ -102,7 +103,7 @@
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
 * index on `user_id` referencing `users`
-* index on `restaurant_id` referencing `restaurants
+* index on `restaurant_id` referencing `restaurants`
 
 ## `restaurant_categories`
 | column name  | data type | details               |
@@ -132,6 +133,7 @@
 | `created_at`       | datetime  | not null                  |
 | `updated_at`       | datetime  | not null                  |
 * index on `restaurant_id` referencing `restaurants`
+
 //dinner, lunch etc
 
 ## `menu_categories`
@@ -143,6 +145,7 @@
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
 * index on `menu_id` referencing `menu`
+
 //desserts, starters, meats etc
 
 ## `items`
