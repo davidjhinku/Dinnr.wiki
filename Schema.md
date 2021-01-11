@@ -20,12 +20,31 @@
 // I'm trying to decide how to associate reviews. Belongs to users/restaurants but can only be done after a reservation is completed, would it make sense to have reviews belong to reservations and they'd then tie to users/restaurants through reservations?
 
 ## `restaurants`
-
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| `id`        | integer   | not null, primary key          |
+| `name`      | string    | not null, indexed, unique      |
+| `owner_id`  | string    | not null, indexed, foreign key |
+| `email`     | string    | not null                       |
+| `address`   | string    | not null                       |
+| `city`      | string    | not null                       |
+| `state`     | string    | not null                       |
+| `zip`       | string    | not null                       |
+* index on `name, unique: true`
+* index on `owner_id` referencing `users`
+* `has_many` favorites
+* `has_many` reservations
+* `has_many` reviews
+* `has_many` categories
+* `has_many` attribute
+* `has_many` menus
 
 ## `reservations`
 
 
 ## `reviews`
+
+## something `timeslots` and `chairs`???
 
 ## `favorites`
 | column name        | data type | details                        |
@@ -35,10 +54,8 @@
 | `restaurant_id`    | string    | not null, indexed, foreign key |
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
-* index on `user_id` 
-* index on `restaurant_id`
-* `user_id` references `users`
-* `restaurant_id` references `restaurants`
+* index on `user_id` referencing `users`
+* index on `restaurant_id` referencing `restaurants
 
 ## `restaurant_categories`
 | column name  | data type | details               |
@@ -56,10 +73,8 @@
 | `restaurant_id`          | integer   | not null, indexed, foreign key |
 | `created_at`             | datetime  | not null                       |
 | `updated_at`             | datetime  | not null                       |
-* index on `restaurant_category_id`
-* index on `restaurant_id`
-* `restaurant_category_id` references `restaurant_categories`
-* `restaurant_id` references `items`
+* index on `restaurant_category_id` referencing `restaurant_categories`
+* index on `restaurant_id` referencing `items`
 
 ## `menu`
 | column name        | data type | details                   |
@@ -69,8 +84,7 @@
 | `restaurant_id`    | string    | not null, indexed         |
 | `created_at`       | datetime  | not null                  |
 | `updated_at`       | datetime  | not null                  |
-* index on `restaurant_id`
-* `restaurant_id` references `restaurants`
+* index on `restaurant_id` referencing `restaurants`
 //dinner, lunch etc
 
 ## `menu_categories`
@@ -81,8 +95,7 @@
 | `menu_id`          | string    | not null, indexed, foreign key |
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
-* index on `menu_id`
-* `menu_id` references `menu`
+* index on `menu_id` referencing `menu`
 //desserts, starters, meats etc
 
 ## `items`
@@ -103,7 +116,5 @@
 | `item_id`          | string    | not null, indexed, foreign key |
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
-* index on `menu_category_id`
-* index on `item_id`
-* `menu_category_id` references `menu_categories`
-* `item_id` references `items`
+* index on `menu_category_id` referencing `menu_categories`
+* index on `item_id` referencing `items`
