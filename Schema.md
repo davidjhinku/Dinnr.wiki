@@ -17,7 +17,6 @@
 * `has_many` favorites
 * `has_many` reservations
 * `has_many` reviews
-// I'm trying to decide how to associate reviews. Belongs to users/restaurants but can only be done after a reservation is completed, would it make sense to have reviews belong to reservations and they'd then tie to users/restaurants through reservations?
 
 ## `restaurants`
 | column name | data type | details                        |
@@ -38,13 +37,27 @@
 * `has_many` categories
 * `has_many` attribute
 * `has_many` menus
+//Need some form of login to manage who can create a restaurant and view it's reservations. Was deciding between linking this to an existing user or having restaurant inherit from user to have auth
 
 ## `reservations`
 
 
 ## `reviews`
+| column name      | data type | details                        |
+|------------------|-----------|--------------------------------|
+| `id`             | integer   | not null, primary key          |
+| `rating`         | integer   | not null                       |
+| `review`         | text      | not null                       |
+| `reservation_id` | integer   | not null, indexed, foreign key |
+| `user_id`        | integer   | not null, indexed, foreign key |
+| `restaurant_id`  | integer   | not null, indexed, foreign key |
+| `created_at`     | datetime  | not null                       |
+| `updated_at`     | datetime  | not null                       |
+* index on `reservation_id` referencing `reservations`
+* index on `user_id` referencing `users`
+* index on `restaurant_id` referencing `restaurants`
 
-## something `timeslots` and `chairs`???
+## something `timeslots` and `tables` and `businesshours???
 
 ## `favorites`
 | column name        | data type | details                        |
