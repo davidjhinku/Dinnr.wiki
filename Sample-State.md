@@ -38,7 +38,7 @@
             },
             5: {
                 id: 5,
-                name: "Cafe Wonderful"
+                name: "Cafe Wonderful",
                 ownerId: 16,
                 email: "cwonder@gmail.com",
                 address: "540 Rose Ave",
@@ -54,7 +54,7 @@
                 restaurantId: 5
             },
             7: {
-                id: 7
+                id: 7,
                 userId: 25,
                 restaurantId: 25
             }
@@ -70,7 +70,7 @@
                 imgUrl: "https://imagesvc.meredithcorp.io/v3/mm/image?url=https%3A%2F%2Fstatic.onecms.io%2Fwp-content%2Fuploads%2Fsites%2F9%2F2020%2F04%2F16%2Fspicy-cumin-braised-pork-FT-RECIPE0520-1.jpg"
             },
             2: {
-                id: 2
+                id: 2,
                 rating: 3,
                 review: "My food was tasty but parking was hard to find",
                 reservationId: 5,
@@ -81,7 +81,7 @@
         businessHours: {
             1: {
                 id: 1,
-                date: 0, [for PM: .getDay() to return 0-6 day of the week]
+                date: 0, [for PM: .getDay() to return 0-6 day of the week],
                 openAt: 8, [for PM: will need to determine how to add in minutes, ]
                 closeAt: 22,
                 restaurantId: 5
@@ -98,7 +98,7 @@
             3: {
                 id: 3,
                 date: Mon, 11 Jan 2021 20:00:00 UTC +00:00,
-                duration: 2, [for PM: represents a 2 hour block]
+                duration: 2, [for PM: represents a 2 hour block],
                 available: false, [for PM: booked to reservation 1 below, set to not available]
                 business_hours_id: 1
             },
@@ -168,17 +168,17 @@
         menuCategories: {
             1: {
                 id: 1,
-                name: "Desset"
+                name: "Desset",
                 menuId: 2
             },
             2: {
                 id: 2,
-                name: "Main"
+                name: "Main",
                 menuId: 2
             },
             4: {
                 id: 4,
-                name: "Starter"
+                name: "Starter",
                 menuId: 2
             }            
         },
