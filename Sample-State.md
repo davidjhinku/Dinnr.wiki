@@ -82,7 +82,7 @@
             1: {
                 id: 1,
                 date: 0, [for PM: .getDay() to return 0-6 day of the week],
-                openAt: 8, [for PM: will need to determine how to add in minutes, ]
+                openAt: 8, [for PM: will need to determine how to add in minutes],
                 closeAt: 22,
                 restaurantId: 5
             },
@@ -244,12 +244,12 @@
         loading: true/false
     },
     errors: {
-        session: ["Incorrect username/password combination"]
-        userCreation: ["Please fill out all require fields"]
-        restaurantCreation: ["Please enter a valid email"]
-        reviews: ["Please enter a rating"]
-        businessHours: ["Opening time must be before closing time"]
-        reservations: ["There are currently no available timespots with 2 hours of your desired reservation"]
+        session: ["Incorrect username/password combination"],
+        userCreation: ["Please fill out all require fields"],
+        restaurantCreation: ["Please enter a valid email"],
+        reviews: ["Please enter a rating"],
+        businessHours: ["Opening time must be before closing time"],
+        reservations: ["There are currently no available timespots with 2 hours of your desired reservation"],
         itemCreation: ["You must fill out a price for your item"]
     },
     session: { currentUserId: 8 }
