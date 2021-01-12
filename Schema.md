@@ -23,7 +23,7 @@
 |-------------|-----------|--------------------------------|
 | `id`        | integer   | not null, primary key          |
 | `name`      | string    | not null, indexed, unique      |
-| `owner_id`  | string    | not null, indexed, foreign key |
+| `owner_id`  | integer   | not null, indexed, foreign key |
 | `email`     | string    | not null                       |
 | `address`   | string    | not null                       |
 | `city`      | string    | not null                       |
@@ -45,7 +45,7 @@
 |--------------------|-----------|--------------------------------|
 | `id`               | integer   | not null, primary key          |
 | `user_id`          | integer   | not null, indexed, foreign key |
-| `restaurant_id`    | string    | not null, indexed, foreign key |
+| `restaurant_id`    | integer   | not null, indexed, foreign key |
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
 * index on `user_id` referencing `users`
@@ -129,7 +129,7 @@
 |--------------------|-----------|---------------------------|
 | `id`               | integer   | not null, primary key     |
 | `name`             | string    | not null                  |
-| `restaurant_id`    | string    | not null, indexed         |
+| `restaurant_id`    | integer   | not null, indexed         |
 | `created_at`       | datetime  | not null                  |
 | `updated_at`       | datetime  | not null                  |
 * index on `restaurant_id` referencing `restaurants`
@@ -141,7 +141,7 @@
 |--------------------|-----------|--------------------------------|
 | `id`               | integer   | not null, primary key          |
 | `name`             | string    | not null                       |
-| `menu_id`          | string    | not null, indexed, foreign key |
+| `menu_id`          | integer   | not null, indexed, foreign key |
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
 * index on `menu_id` referencing `menu`
@@ -162,8 +162,8 @@
 | column name        | data type | details                        |
 |--------------------|-----------|--------------------------------|
 | `id`               | integer   | not null, primary key          |
-| `menu_category_id` | string    | not null, indexed, foreign key |
-| `item_id`          | string    | not null, indexed, foreign key |
+| `menu_category_id` | integer   | not null, indexed, foreign key |
+| `item_id`          | integer   | not null, indexed, foreign key |
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
 * index on `menu_category_id` referencing `menu_categories`
