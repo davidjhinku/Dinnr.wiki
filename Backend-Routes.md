@@ -31,7 +31,7 @@ NOTE: `api/users/:id` will also `GET` `reservations`, `favorites`, and `reviews`
 + `PATCH /api/restaurants/:id` - updates a restaurant
 + `DELETE /api/restaurants/:id` - deletes a restaurant
 
-NOTE: `api/restaurants/show.json.jbuilder` will also `GET` `reviews`, `business_hours`, `menu`, `menu_categories, and `items`
+NOTE: `api/restaurants/show.json.jbuilder` will also `GET` `reviews`, `business_hours`, `menu`, `menu_categories`, and `items`
 
 NOTE: when logged in as the owner, `api/restaurant/:id` will also `GET`, `POST`, and `DELETE` `reservations`, `business_hours` and `menu`
 
