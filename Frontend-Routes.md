@@ -4,21 +4,65 @@
 * `Root`
   * `App`
     * `NavigationBar`
-    * All components to be rendered between the `NavigationBar` and `Footer`
+    * _All components to be rendered between the `NavigationBar` and `Footer`_
     * `Footer`
       * `SocialLinks`
 
 ### Components rendered by frontend routes
 * `/`
+  * `RestaurantSearch`
+    * `Photo`
+    * `RestaurantSearch`
+  * `RestaurantCarousel`
+    * `Photo`
+    * `ReviewRating`
+    * `RestaurantDetail`
 
-* `/restaurants/signup`
-
+* `/users/:userId`
+  * `ProfileComponent`
+    * `ProfileLinks`
+    * `UserDetail`
+      * `UserDetailItems`
 
 //Note: User login and sign up are handled through an overlay from any page and don't have their own route
+* `/users/:userId/reservations`
+    * `ReservationIndex`
+      * `Photo`
+      * `RestaurantDetail`
+      * `ReservationDetail`
+    * `FavoritesIndex`
+      * 
+
+
+
+* `/restaurants/signup`
+  * `RestaurantForm`
 
 * `/restaurants`
+  * `RestaurantComponent`
+    * `RestaurantFilter`
+    * `RestaurantIndex`
+      * `RestaurantDetail`
+        * `Photo`
+        * `ReviewRating`
+        * `RestaurantDetailItems`
+        * `ReservationIndex`
+          * `TimeslotItem`
 
 * `/restaurants/:restaurantId`
+  * `RestaurantComponent`
+    * `RestaurantDetail`
+      * `Photo`
+      * `ReviewRating`
+    * `MenuComponent`
+      * `MenuCategory`
+      * `MenuItems`
+        * `MenuItemsDetail`
+    * `Photos`
+    * `ReviewsIndex`
+      * `ReviewItem`
+  * `ReservationForm`
+    * `TimeslotItem`
 
 * `/restaurants/:restaurantId/edit`
 
@@ -29,6 +73,6 @@
 
 //Note: Menu will never be viewed on it's own page. It will be rendered on the restaurant page and accessed through the restaurant edit page
 
-* `/users/:userId`
+
 
 
