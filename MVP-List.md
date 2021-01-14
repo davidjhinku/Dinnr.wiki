@@ -7,37 +7,35 @@ Dinnr is an OpenTable clone that allows users to create, search, and favorite lo
 ### **2. New account creation, login, and guest/demo login (01/20/21, 2 days)**
 * Users can sign up, sign in, and logout 
 * Users can use a demo login to test the site
-* Users can't access area's without login (reservations, favorites, creating reviews)
+* Users can't access area's without login (reservations, favorites, creating reviews, creating restaurants)
   * Viewing restaurants with user reviews will still be visible
 
 ### **3. Restaurants (01/23/21, 3 days)**
-* Users will be able to view restaurants and reviews in scrollable containers
-* Toggling to the business page shows the restaurant creation form
-* Main Show Page
-  * Container with banner image, logo, location, sign-in, and sign-out
-    * Button to switch to 'Business' accounts page
-  * Container to search for a table
+* Users will be able to view restaurants on the splash page, restaurant search and individual restaurant pages
+* Only a logged in user can create a restaurant. Toggle in header to jump straight to restaurant creation
+* Restaurants will be managed from users profile page
+* Splash page
+  * Header (viewable on all pages) with logo, location, and sign-in/sign-out or profile
+    * Button to jump to restaurant creation
+  * Banner to find a table with built in search
     * Must select date, time, party size
     * Optional entry for location, restaurant, or cuisine
-  * When logged-in:
-    * Extra containers (see bonus 1 below)
-  * Other following containers:
-    * Scrollable container of restaurants at location set in the banner
-      * Will display restaurant image, name, rating and location
-    * Restaurant match quiz (see bonus 4 below)
-  * Footer containing about and social links
+  * Scrollable horizontal list of restaurants at location set in the banner (will need a default when not logged in)
+    * Each restaurant component includes image, name, rating and location
+  * Rotating restaurant list (see bonus 1 below)
+  * Restaurant match quiz (see bonus 4 below)
+  * Footer (viewable on all pages) containing social links
 
 ### **4. Reservations (01/25/21, 2 days)**
 * Reservations can be made when logged in
-  * If not logged in, a request for a reservation redirects to login page
-    * Successful login redirects to complete reservation
-* Users can view, edit and delete their reservations in the accounts page
-* Owners can view booked reservations in their business profiles
+  * If not logged in, a request for a reservation brings up login/signup popup
+    * Successful login and reservation redirects to restaurant show page
+* Users can view, edit and delete their reservations in their profile
 
 ### **5. Reviews/Ratings (01/27/21, 2 days)**
-* Users can leave a review and rating after their reservation which are publicly viewable
+* Users can leave a review and rating on past reservations from their profile page
   * Rating from 1-5 stars and review length > 140 characters required to save
-* Users can see a list of all reviews left by them
+* Users can see a list of all reviews left by them through their profile
 * Users can edit or delete their own reviews
 
 ### **6. Favorites (01/28/21, 1 days)**
@@ -45,20 +43,19 @@ Dinnr is an OpenTable clone that allows users to create, search, and favorite lo
   * If not logged-in, redirect to login page then favorite upon successful login
 * Favorites list can be managed from profile or through click on star icon from main view page
 
-### **Bonus 1. Logged-in containers**
-* Scrollable container of upcoming reservations
-  * Rotating selection of 1 additional container chosen at random
-    * Scrollable container of restaurants to visit again
-      * Conditionally displayed if no review left or rated 4-5 stars
-    * Scrollable container of favorite restaurants
-    * Scrollable container of want-to-go restaurants (see bonus 2 below)
+### **Bonus 1. Splash page containers**
+* Rotating selection of 1 additional container chosen at random
+  * Scrollable container of restaurants to visit again
+    * Conditionally displayed if no review left or rated 4-5 stars
+  * Scrollable container of favorite restaurants
+  * Scrollable container of want-to-go restaurants (see bonus 2 below)
 
 ### **Bonus 2. Want-to-go**
 * Users can add restaurants to a list to visit at a later time
-* Restaurants can be added or removed through toggles on main page or through profile
 
-### **Bonus 3. Review reminder**
-* Will display a banner to review most recent booking if review hasn't been left
+### **Bonus 3. Notifications**
+* Reminder to review most recent booking if review hasn't been left
+* Reminder for upcoming reservations
 * Option to dismiss reminder
 
 ### **Bonus 4. Discover/explore**
