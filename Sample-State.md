@@ -76,7 +76,7 @@
                 reservationId: 5,
                 userId: 25,
                 restaurantId: 5,
-            } [for PM: no image as it's not required to sumbit a review]
+            } [for PM: no image as it's not required to submit a review]
         },
         businessHours: {
             1: {
@@ -157,12 +157,12 @@
             2: {
                 id: 2,
                 name: "Lunch",
-                retuarantId: 1
+                restaurantId: 1
             },
             4: {
                 id: 4,
                 name: "Dinner",
-                retuarantId: 1
+                restaurantId: 1
             }            
         },
         menuCategories: {
@@ -241,7 +241,8 @@
         },
     },
     ui: {
-        loading: true/false
+        loading: true/false,
+        modal: true/false [for PM: the login/signup popup]
     },
     errors: {
         session: ["Incorrect username/password combination"],
