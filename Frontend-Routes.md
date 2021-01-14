@@ -28,7 +28,7 @@
 
 * `/users/:userId/reservations`
   * `ReservationIndex`
-    * `ReservationItem
+    * `ReservationItem`
       * `Photo`
       * `RestaurantDetail`
       * `ReservationDetail`
