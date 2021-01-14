@@ -25,15 +25,20 @@
       * `UserDetailItems`
 
 //Note: User login and sign up are handled through an overlay from any page and don't have their own route
+
 * `/users/:userId/reservations`
-    * `ReservationIndex`
+  * `ReservationIndex`
+    * `ReservationItem
       * `Photo`
       * `RestaurantDetail`
       * `ReservationDetail`
-    * `FavoritesIndex`
-      * 
 
-
+* `/users/:userId/favorites`
+  * `FavoritesIndex`
+    * `FavoriteItem`
+      * `Photo`
+      * `RestaurantDetail`
+      * `ReservationDetail`
 
 * `/restaurants/signup`
   * `RestaurantForm`
@@ -65,14 +70,13 @@
     * `TimeslotItem`
 
 * `/restaurants/:restaurantId/edit`
+  * `EditRestaurantForm`
+  * `EditMenuComponent`
 
 * `/restaurants/:restaurantId/edit/createMenu`
+  * `NewMenuForm`
 
 * `/restaurants/:restaurantId/edit/menu/:menuId`
-
+  * `EditMenuForm`
 
 //Note: Menu will never be viewed on it's own page. It will be rendered on the restaurant page and accessed through the restaurant edit page
-
-
-
-
