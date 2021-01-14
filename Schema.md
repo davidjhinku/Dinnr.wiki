@@ -17,6 +17,7 @@
 * `has_many` favorites
 * `has_many` reservations
 * `has_many` reviews
+* `has_many` restaurants
 
 ## `restaurants`
 | column name | data type | details                        |
@@ -24,21 +25,18 @@
 | `id`        | integer   | not null, primary key          |
 | `name`      | string    | not null, indexed, unique      |
 | `owner_id`  | integer   | not null, indexed, foreign key |
-| `email`     | string    | not null                       |
+| `bio`       | text      | not null                       |
 | `address`   | string    | not null                       |
 | `city`      | string    | not null                       |
 | `state`     | string    | not null                       |
 | `zip`       | string    | not null                       |
 * index on `name, unique: true`
 * index on `owner_id` referencing `users`
-* `has_many` favorites
+* `has_many` favorited_by
 * `has_many` reservations
 * `has_many` reviews
 * `has_many` categories
-* `has_many` attribute
 * `has_many` menus
-
-//Need some form of login to manage who can create a restaurant and view it's reservations. Was deciding between linking this to an existing user or having restaurant inherit from user to have auth
 
 ## `favorites`
 | column name        | data type | details                        |
@@ -70,7 +68,7 @@
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
 | `id`            | integer   | not null, primary key          |
-| `date`          | date      | not null                       |
+| `day_of_week`   | date      | not null                       |
 | `open_at`       | time      | not null                       |
 | `close_at`      | time      | not null                       |
 | `restaurant_id` | integer   | not null, indexed, foreign key |
@@ -83,7 +81,6 @@
 |---------------------|-----------|--------------------------------|
 | `id`                | integer   | not null, primary key          |
 | `date`              | date      | not null, indexed              |
-| `duration`          | integer   | not null                       |
 | `available`         | boolean   | not null                       |
 | `business_hours_id` | integer   | not null, indexed, foreign key |
 | `created_at`        | datetime  | not null                       |
@@ -112,6 +109,7 @@
 | `name`       | string    | not null              |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
+* `has_many` restaurants
 
 ## `restaurant_category_joins`
 | column name              | data type | details                        |
@@ -133,6 +131,7 @@
 | `created_at`       | datetime  | not null                  |
 | `updated_at`       | datetime  | not null                  |
 * index on `restaurant_id` referencing `restaurants`
+* `has_one` restaurant
 
 //dinner, lunch etc
 
@@ -145,7 +144,7 @@
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
 * index on `menu_id` referencing `menu`
-
+* `has_many` items
 //desserts, starters, meats etc
 
 ## `items`
@@ -157,6 +156,7 @@
 | `price`       | integer   | not null              |
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
+* `has_many` menu_categories
 
 ## `menu_items_joins`
 | column name        | data type | details                        |
