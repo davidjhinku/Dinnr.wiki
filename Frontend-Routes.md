@@ -40,9 +40,6 @@
       * `RestaurantDetail`
       * `ReservationDetail`
 
-* `/restaurants/signup`
-  * `RestaurantForm`
-
 * `/restaurants`
   * `RestaurantComponent`
     * `RestaurantFilter`
@@ -51,8 +48,7 @@
         * `Photo`
         * `ReviewRating`
         * `RestaurantDetailItems`
-        * `ReservationIndex`
-          * `TimeslotItem`
+        * `ReservationComponent`
 
 * `/restaurants/:restaurantId`
   * `RestaurantComponent`
@@ -67,7 +63,12 @@
     * `ReviewsIndex`
       * `ReviewItem`
   * `ReservationForm`
-    * `TimeslotItem`
+    * `ReservationComponent
+
+### Bonus routes for restaurant management
+
+* `/restaurants/signup`
+  * `RestaurantForm`
 
 * `/restaurants/:restaurantId/edit`
   * `EditRestaurantForm`
