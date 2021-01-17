@@ -7,16 +7,13 @@ Dinnr is an OpenTable clone that allows users to create, search, and favorite lo
 ### **2. New account creation, login, and guest/demo login (01/20/21, 2 days)**
 * Users can sign up, sign in, and logout 
 * Users can use a demo login to test the site
-* Users can't access area's without login (reservations, favorites, creating reviews, creating restaurants)
+* Users can't access area's without login (reservations, favorites, creating reviews)
   * Viewing restaurants with user reviews will still be visible
 
 ### **3. Restaurants (01/23/21, 3 days)**
 * Users will be able to view restaurants on the splash page, restaurant search and individual restaurant pages
-* Only a logged in user can create a restaurant. Toggle in header to jump straight to restaurant creation
-* Restaurants will be managed from users profile page
 * Splash page
   * Header (viewable on all pages) with logo, location, and sign-in/sign-out or profile
-    * Button to jump to restaurant creation
   * Banner to find a table with built in search
     * Must select date, time, party size
     * Optional entry for location, restaurant, or cuisine
@@ -65,7 +62,7 @@ Dinnr is an OpenTable clone that allows users to create, search, and favorite lo
 * Users still fill out date, party size, and location
 * Submission generates list of matches with links to book 
 
-### **Bonus 5. Helpful Reviews**
+### **Bonus 5. Helpful reviews**
 * Users can mark other reviews as helpful
 * Reviews will display a counter of thumbs
 * Most helpful review will be displayed at top of reviews list
@@ -74,5 +71,10 @@ Dinnr is an OpenTable clone that allows users to create, search, and favorite lo
 * Rewards program for making reservations and leaving reviews
 * User profiles will display badges indicating status in program (bronze, silver, and gold)
 * Users can view their progress towards earning status in their account page
+
+### **Bonus 7. Restaurant creation**
+* User's can create a restaurant from the restaurant management page
+* Toggle in header to jump straight to restaurant creation
+* Restaurant management page will display menu creation/edit links
 
 ### **7. Production README (01/29/21, 0.5 days)**
