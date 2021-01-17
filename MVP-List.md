@@ -76,5 +76,6 @@ Dinnr is an OpenTable clone that allows users to create, search, and favorite lo
 * User's can create a restaurant from the restaurant management page
 * Toggle in header to jump straight to restaurant creation
 * Restaurant management page will display menu creation/edit links
+  * Menu pages will contain item creation/edit
 
 ### **7. Production README (01/29/21, 0.5 days)**
