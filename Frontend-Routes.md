@@ -65,7 +65,7 @@
   * `ReservationForm`
     * `ReservationComponent
 
-### Bonus routes for restaurant management
+### Bonus routes for [restaurant management](https://github.com/davidjhinku/Dinnr/wiki/MVP-List#bonus-7-restaurant-creation)
 
 * `/restaurants/signup`
   * `RestaurantForm`
