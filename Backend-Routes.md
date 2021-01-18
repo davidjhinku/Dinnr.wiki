@@ -34,12 +34,7 @@ NOTE: `api/restaurants/show.json.jbuilder` will also `GET` `reviews`, `business_
 + `GET /api/restaurants/:restaurant_id/menus` - returns all the menus for a given restaurant
 + `GET /api/restaurants/:restaurant_id/menus/:id` - returns one menu for a given restaurant
 
-### `items`
-+ `POST /api/restaurants/:restaurant_id/items` - create a new item
-+ `PATCH /api/restaurants/:restaurant_id/items/:id` - update an existing item
-+ `DELETE /api/restaurants/:restaurant_id/items/:id` - delete an existing item
-
-NOTE: `items` will be a nested route under a restaurants and will only be accessible directly to restaurant owners
+NOTE: `/api/restaurants/:restaurant_id/menus/:id` will also `GET` `items` associated with that menu
 
 ## Bonus routes for [restaurant management](https://github.com/davidjhinku/Dinnr/wiki/MVP-List#bonus-7-restaurant-creation)
 
@@ -54,3 +49,8 @@ NOTE: when logged in as the owner, `api/restaurant/:id` will also `GET`, `POST`,
 + `POST /api/restaurants/:restaurant_id/menus` - creates a menu
 + `PATCH /api/restaurants/:restaurant_id/menus/:id` - creates a menu
 + `DELETE /api/restaurants/:restaurant_id/menus/:id` - deletes a menu
+
+### `items`
++ `POST /api/restaurants/:restaurant_id/items` - create a new item
++ `PATCH /api/restaurants/:restaurant_id/items/:id` - update an existing item
++ `DELETE /api/restaurants/:restaurant_id/items/:id` - delete an existing item
