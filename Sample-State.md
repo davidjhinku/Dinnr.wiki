@@ -29,8 +29,11 @@
             1: {
                 id: 1,
                 name: "Tulip Apothecary",
-                ownerId: 8,
-                email: "tapoth@gmail.com",
+                bio: "Locally curated favorites all sourced within 100 miles",
+                cuisineType: "American",
+                priceRange: 2, [for PM: 1-4 dollar signs represented 0-3 in the db]
+                lat: 40.81796,
+                lng: -73.95546,
                 address: "4783 Old Broadway",
                 city: "New York",
                 state: "NY",
@@ -39,8 +42,11 @@
             5: {
                 id: 5,
                 name: "Cafe Wonderful",
-                ownerId: 16,
-                email: "cwonder@gmail.com",
+                bio: "A vibrant collection of international flavors",
+                cuisineType: "International",
+                priceRange: 1,
+                lat: 33.99862,
+                lng: -118.47288,
                 address: "540 Rose Ave",
                 city: "Los Angeles",
                 state: "CA",
@@ -82,34 +88,17 @@
             1: {
                 id: 1,
                 date: 0, [for PM: .getDay() to return 0-6 day of the week],
-                openAt: 8, [for PM: will need to determine how to add in minutes],
-                closeAt: 22,
+                openAt: 8.30, [for PM: will need to determine how to add in minutes],
+                closeAt: 22.00,
                 restaurantId: 5
             },
             6: {
                 id: 6,
                 date: 5,
-                openAt: 10,
-                closeAt: 20,
+                openAt: 10.00,
+                closeAt: 20.45,
                 restaurantId: 5
             }
-        },
-        timeslots: {
-            3: {
-                id: 3,
-                date: Mon, 11 Jan 2021 20:00:00 UTC +00:00,
-                duration: 2, [for PM: represents a 2 hour block],
-                available: false, [for PM: booked to reservation 1 below, set to not available]
-                business_hours_id: 1
-            },
-            25: {
-                id: 3,
-                date: Wed, 13 Jan 2021 10: 00: 00 UTC +00: 00,
-                duration: 2,
-                available: true,
-                business_hours_id: 6
-            }
-
         },
         reservations: {
             1: {
@@ -117,40 +106,16 @@
                 date: Mon, 11 Jan 2021,
                 time: 20: 00: 00 UTC +00: 00,
                 party_size: 4,
-                timeslot_id: 3
+                user_id: 8,
+                restaurant_id: 1
             },
             6: {
                 id: 6,
                 date: Mon, 18 Jan 2021,
                 time: 14: 00: 00 UTC +00: 00,
                 party_size: 2,
-                timeslot_id: 18
-            }
-        },
-        restaurantCategories: {
-            1: {
-                id: 1,
-                name: "Sichuan"
-            },
-            6: {
-                id: 6,
-                name: "Seafood"
-            },
-            12: {
-                id: 12,
-                name: "French"
-            }
-        },
-        restaurantCategoryJoins: {
-            1: {
-                id: 1,
-                restaurantCategoryId: 6,
-                restaurantId: 1
-            },
-            18: {
-                id: 18,
-                restaurantCategoryId: 1,
-                restaurantId: 5
+                user_id: 16,
+                restaurant_id: 5
             }
         },
         menu: {
@@ -163,23 +128,6 @@
                 id: 4,
                 name: "Dinner",
                 restaurantId: 1
-            }            
-        },
-        menuCategories: {
-            1: {
-                id: 1,
-                name: "Desset",
-                menuId: 2
-            },
-            2: {
-                id: 2,
-                name: "Main",
-                menuId: 2
-            },
-            4: {
-                id: 4,
-                name: "Starter",
-                menuId: 2
             }            
         },
         items: {
@@ -220,22 +168,22 @@
         menuItemsJoins: {
             1: {
                 id: 1,
-                menuCategoryId: 2,
+                menuId: 2,
                 itemId: 3
             },
             2: {
                 id: 2,
-                menuCategoryId: 4,
+                menuId: 4,
                 itemId: 3
             }, [for PM: same food item can belong to multiple categories]
             4: {
                 id: 4,
-                menuCategoryId: 1,
+                menuId: 1,
                 itemId: 7
             },
             6: {
                 id: 6,
-                menuCategoryId: 4,
+                menuId: 4,
                 itemId: 1
             } [for PM: same category will have multiple food items]                        
         },
