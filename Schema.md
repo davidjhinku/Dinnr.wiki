@@ -99,7 +99,6 @@
 |--------------------|-----------|---------------------------|
 | `id`               | integer   | not null, primary key     |
 | `name`             | string    | not null                  |
-| `menu_category`    | string    | not null                  |
 | `restaurant_id`    | integer   | not null, indexed         |
 | `created_at`       | datetime  | not null                  |
 | `updated_at`       | datetime  | not null                  |
