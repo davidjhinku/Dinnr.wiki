@@ -73,8 +73,8 @@
 |-----------------|-----------|--------------------------------|
 | `id`            | integer   | not null, primary key          |
 | `day_of_week`   | date      | not null                       |
-| `open_at`       | time      | not null                       |
-| `close_at`      | time      | not null                       |
+| `open_at`       | float     | not null                       |
+| `close_at`      | float     | not null                       |
 | `restaurant_id` | integer   | not null, indexed, foreign key |
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
