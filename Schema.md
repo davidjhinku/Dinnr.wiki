@@ -45,7 +45,7 @@
 | column name     | data type | details                        |
 |-----------------|-----------|--------------------------------|
 | `id`            | integer   | not null, primary key          |
-| `day_of_week`   | date      | not null                       |
+| `day_of_week`   | integer   | not null                       |
 | `open_at`       | float     | not null                       |
 | `close_at`      | float     | not null                       |
 | `restaurant_id` | integer   | not null, indexed, foreign key |
