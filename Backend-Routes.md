@@ -15,6 +15,7 @@ NOTE: `api/users/:id` will also `GET` `reservations`, `favorites`, and `reviews`
 + `DELETE /api/session` - log out
 
 ### `reservations`
++ `GET /api/reservations/:id` - see an existing reservation
 + `POST /api/reservations` - create a new reservation
 + `PATCH /api/reservations/:id` - update an existing reservation
 + `DELETE /api/reservations/:id` - delete an existing reservation
@@ -26,9 +27,8 @@ NOTE: `api/users/:id` will also `GET` `reservations`, `favorites`, and `reviews`
 NOTE: `api/restaurants/show.json.jbuilder` will also `GET` `reviews`, `business_hours`, `menu`, and `items`
 
 ### `business_hours`
-+ `POST /api/business_hours` - create new business hours
-+ `PATCH /api/business_hours/:id` - update existing business hours
-+ `DELETE /api/business_hours/:id` - delete existing business hours
++ `GET /api/restaurants/:restaurant_id/business_hours` - gets information on a restaurants hours
++ `GET /api/restaurants/:restaurant_id/business_hours/:id` - gets information on hours for one day
 
 ### `menu`
 + `GET /api/restaurants/:restaurant_id/menus` - returns all the menus for a given restaurant
@@ -44,6 +44,11 @@ NOTE: `/api/restaurants/:restaurant_id/menus/:id` will also `GET` `items` associ
 + `DELETE /api/restaurants/:id` - deletes a restaurant
 
 NOTE: when logged in as the owner, `api/restaurant/:id` will also `GET`, `POST`, and `DELETE` `reservations`, `business_hours` and `menu`
+
+### `business_hours`
++ `POST /api/restaurants/:restaurant_id/business_hours` - create new business hours
++ `PATCH /api/restaurants/:restaurant_id/business_hours/:id` - update existing business hours
++ `DELETE /api/restaurants/:restaurant_id/business_hours/:id` - delete existing business hours
 
 ### `menu`
 + `POST /api/restaurants/:restaurant_id/menus` - creates a menu
