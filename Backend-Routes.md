@@ -26,16 +26,6 @@ NOTE: `api/users/:id` will also `GET` `reservations`, `favorites`, and `reviews`
 
 NOTE: `api/restaurants/show.json.jbuilder` will also `GET` `reviews`, `business_hours`, `menu`, and `items`
 
-### `business_hours`
-+ `GET /api/restaurants/:restaurant_id/business_hours` - gets information on a restaurants hours
-+ `GET /api/restaurants/:restaurant_id/business_hours/:id` - gets information on hours for one day
-
-### `menu`
-+ `GET /api/restaurants/:restaurant_id/menus` - returns all the menus for a given restaurant
-+ `GET /api/restaurants/:restaurant_id/menus/:id` - returns one menu for a given restaurant
-
-NOTE: `/api/restaurants/:restaurant_id/menus/:id` will also `GET` `items` associated with that menu
-
 ## Bonus routes for [restaurant management](https://github.com/davidjhinku/Dinnr/wiki/MVP-List#bonus-7-restaurant-creation)
 
 ### `restaurants`
