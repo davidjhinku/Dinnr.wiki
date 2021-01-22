@@ -24,15 +24,17 @@
 | `id`          | integer   | not null, primary key          |
 | `name`        | string    | not null, indexed, unique      |
 | `bio`         | text      | not null                       |
-| `cuisine_type`| string    | not null                       |
+| `cuisine_type`| string    | not null, indexed              |
 | `price_range` | string    | not null                       |
 | `lat`         | float     | not null                       |
 | `lng`         | float     | not null                       |
 | `address`     | string    | not null                       |
-| `city`        | string    | not null                       |
+| `city`        | string    | not null, indexed              |
 | `state`       | string    | not null                       |
 | `zip`         | string    | not null                       |
 * index on `name, unique: true`
+* index on `cuisine_type`
+* index on `city`
 * `has_many` favorited_by
 * `has_many` reservations
 * `has_many` reviews
