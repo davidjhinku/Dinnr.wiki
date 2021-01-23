@@ -10,12 +10,10 @@
 
 ### Components rendered by frontend routes
 * `/`
-  * `RestaurantSearch`
+  * `SearchComponent`
     * `Photo`
     * `RestaurantSearch`
   * `RestaurantCarousel`
-    * `Photo`
-    * `ReviewRating`
     * `RestaurantDetail`
 
 * `/users/:userId`
@@ -40,8 +38,9 @@
       * `RestaurantDetail`
       * `ReservationDetail`
 
-* `/restaurants`
+* `/restaurants` [NOTE: might change to `/search` as it's a search page with a restaurant index component]
   * `RestaurantComponent`
+    * `SearchComponent`
     * `RestaurantFilter`
     * `RestaurantIndex`
       * `RestaurantDetail`
