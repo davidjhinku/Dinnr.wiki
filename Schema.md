@@ -28,6 +28,8 @@
 | `price_range` | string    | not null                       |
 | `lat`         | float     | not null                       |
 | `lng`         | float     | not null                       |
+| `open_at`     | float     | not null                       |
+| `close_at`    | float     | not null                       |
 | `address`     | string    | not null                       |
 | `city`        | string    | not null, indexed              |
 | `state`       | string    | not null                       |
@@ -38,20 +40,7 @@
 * `has_many` favorited_by
 * `has_many` reservations
 * `has_many` reviews
-* `has_many` business_hours
 * `has_many` menus
-
-## `business_hours`
-| column name     | data type | details                        |
-|-----------------|-----------|--------------------------------|
-| `id`            | integer   | not null, primary key          |
-| `day_of_week`   | integer   | not null                       |
-| `open_at`       | float     | not null                       |
-| `close_at`      | float     | not null                       |
-| `restaurant_id` | integer   | not null, indexed, foreign key |
-| `created_at`    | datetime  | not null                       |
-| `updated_at`    | datetime  | not null                       |
-* index on `restaurant_id` referencing `restaurants`
 
 ## `menus`
 | column name        | data type | details                   |
