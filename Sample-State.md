@@ -34,6 +34,8 @@
                 priceRange: 2, [for PM: 1-4 dollar signs represented 0-3 in the db]
                 lat: 40.81796,
                 lng: -73.95546,
+                open_at: 8.00,
+                close_at: 22.00,
                 address: "4783 Old Broadway",
                 city: "New York",
                 state: "NY",
@@ -47,6 +49,8 @@
                 priceRange: 1,
                 lat: 33.99862,
                 lng: -118.47288,
+                open_at: 10.00,
+                close_at: 22.00,
                 address: "540 Rose Ave",
                 city: "Los Angeles",
                 state: "CA",
@@ -83,22 +87,6 @@
                 userId: 25,
                 restaurantId: 5,
             } [for PM: no image as it's not required to submit a review]
-        },
-        businessHours: {
-            1: {
-                id: 1,
-                date: 0, [for PM: .getDay() to return 0-6 day of the week],
-                openAt: 8.30, [for PM: will need to determine how to add in minutes],
-                closeAt: 22.00,
-                restaurantId: 5
-            },
-            6: {
-                id: 6,
-                date: 5,
-                openAt: 10.00,
-                closeAt: 20.45,
-                restaurantId: 5
-            }
         },
         reservations: {
             1: {
@@ -190,14 +178,13 @@
     },
     ui: {
         loading: true/false,
-        modal: true/false [for PM: the login/signup popup]
+        modal: true/false [for PM: the login/signup popup and search form]
     },
     errors: {
         session: ["Incorrect username/password combination"],
         userCreation: ["Please fill out all require fields"],
         restaurantCreation: ["Please enter a valid email"],
         reviews: ["Please enter a rating"],
-        businessHours: ["Opening time must be before closing time"],
         reservations: ["There are currently no available timespots with 2 hours of your desired reservation"],
         itemCreation: ["You must fill out a price for your item"]
     },
