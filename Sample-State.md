@@ -123,28 +123,25 @@
                 id: 1,
                 name: "Mala Pot",
                 description: "A spicy pot of assorted meats, vegetables and noodles",
-                price: 29.99,
-                imgUrl: "https://futuredish.com/wp-content/uploads/2020/06/Mala-Xiang-Guo-2.jpg"
+                price: 29.99
             },
             2: {
                 id: 2,
                 name: "Tofu",
                 description: "Fried in garlic chili oil",
                 price: 12.99
-            }, [for PM: image left out to show items can be added without]
+            },
             3: {
                 id: 3,
                 name: "Seared Tuna",
                 description: "Fresh catch of the day and lightly seared to lock in flavor",
-                price: 34.99,
-                imgUrl: "https://hips.hearstapps.com/hmg-prod.s3.amazonaws.com/images/190226-seared-tuna-435-1552085484.jpg"               
+                price: 34.99              
             },
             4: {
                 id: 4,
                 name: "Mama Burger",
                 description: "Mama's famous smokehouse burger, served with fries and a mothers love",
-                price: 9.99,
-                imgUrl: "https://static.wikia.nocookie.net/allenandwright/images/7/72/56_Mama_Burger.jpg/revision/latest/scale-to-width-down/340?cb=20180124000242"
+                price: 9.99
             },
             7: {
                 id: 7,
