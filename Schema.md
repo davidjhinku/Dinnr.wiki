@@ -94,7 +94,7 @@
 |----------------|-----------|--------------------------------|
 | `id`           | integer   | not null, primary key          |
 | `date`         | date      | not null                       |
-| `time`         | time      | not null                       |
+| `time`         | integer   | not null                       |
 | `party_size`   | integer   | not null                       |
 | `user_id`      | integer   | not null, indexed, foreign key |
 | `restaurant_id`| integer   | not null, indexed, foreign key |
