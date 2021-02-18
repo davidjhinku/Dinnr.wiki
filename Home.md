@@ -2,7 +2,7 @@ Welcome to the Dinnr wiki!
 
 # Dinnr Design Docs
 
-Dinnr Live (to be linked)
+[Dinnr Live](https://dinnr-aa.herokuapp.com/)
 
 * [MVP List](https://github.com/davidjhinku/Dinnr/wiki/MVP-List)
 * [Schema](https://github.com/davidjhinku/Dinnr/wiki/Schema)
